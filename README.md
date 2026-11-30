@@ -18,6 +18,15 @@ flowchart TD
 - The firmware applies supply-voltage filtering, hysteresis and mode selection before updating relay outputs.
 - Blynk reports the selected mode and controller status.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 Dev Module | Runs voltage filtering and mode selection | PlatformIO esp32dev target |
+| Conditioned supply-voltage input | Feeds the firmware's source-selection logic | Single ADC input |
+| Relay command channels | Represent source selection and manual mode requests | Three controller logic outputs |
+| Blynk dashboard | Displays controller mode and reading | Optional network telemetry |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -36,3 +45,12 @@ flowchart TD
 ## Configuration notes
 
 - Pin source: src/main.cpp, SHA-256 prefix 27a700a41ff1. The documented work is the source-switching controller.
+
+## Release notes
+
+- The release demonstrates the ESP32 source-selection state machine with logic traces rather than energizing relays. Cloud credentials are local placeholders and network startup is disabled by default.
+
+## Source files
+
+- [source/firmware/platformio.ini](source/firmware/platformio.ini)
+- [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
