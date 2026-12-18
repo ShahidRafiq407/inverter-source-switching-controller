@@ -2,7 +2,7 @@
 
 ESP32 relay-control project for inverter source selection in a reverse EV charging concept, with filtered voltage readings and remote status.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Inverter Source Switching Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/inverter-source-switching-controller/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Inverter Source Switching Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/automatic-inverter-changeover/).
 
 **Stage** · Firmware prototype
 
